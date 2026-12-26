@@ -9,3 +9,328 @@
   <p>個人履歷測試頁面</p>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陳子喬 Zephyr Chen | 個人履歷</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '"Noto Sans TC"', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#F8F7F4',
+            surface: '#FFFFFF',
+            ink: '#1E293B',
+            muted: '#64748B',
+            accent: '#0F766E',
+            'accent-light': '#CCFBF1',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-canvas text-ink antialiased selection:bg-accent-light selection:text-accent">
+
+  <!-- 頂部導覽列 -->
+  <header class="sticky top-0 z-50 bg-canvas/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="font-bold text-lg tracking-tight text-ink">
+        陳子喬 <span class="text-accent font-semibold">Zephyr Chen</span>
+      </a>
+
+      <!-- 桌面版選單 -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-muted">
+        <a href="#about" class="hover:text-accent transition-colors">關於我</a>
+        <a href="#experience" class="hover:text-accent transition-colors">工作經歷</a>
+        <a href="#skills" class="hover:text-accent transition-colors">核心技能</a>
+        <a href="#projects" class="hover:text-accent transition-colors">精選專案</a>
+        <a href="#certifications" class="hover:text-accent transition-colors">專業證照</a>
+        <a href="#contact" class="px-4 py-2 rounded-full bg-accent text-white hover:bg-teal-800 transition-colors">聯絡我</a>
+      </nav>
+
+      <!-- 手機版選單按鈕 -->
+      <button id="menu-btn" class="md:hidden p-2 rounded-lg text-ink hover:bg-slate-200/60" aria-label="開啟選單">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- 手機版下拉選單 -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-surface px-6 py-4 space-y-3 text-sm font-medium text-muted">
+      <a href="#about" class="block hover:text-accent">關於我</a>
+      <a href="#experience" class="block hover:text-accent">工作經歷</a>
+      <a href="#skills" class="block hover:text-accent">核心技能</a>
+      <a href="#projects" class="block hover:text-accent">精選專案</a>
+      <a href="#certifications" class="block hover:text-accent">專業證照</a>
+      <a href="#contact" class="block text-accent font-semibold">聯絡我</a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-5xl mx-auto px-6">
+
+    <!-- Hero 區塊 -->
+    <section class="py-16 md:py-24 border-b border-slate-200/80">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent-light/70 text-accent text-xs font-semibold mb-6">
+          <span>亞洲大學 經營管理學系</span>
+          <span>•</span>
+          <span>學號 115031083</span>
+        </div>
+        <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-ink leading-tight mb-4">
+          陳子喬 <span class="text-accent">Zephyr Chen</span>
+        </h1>
+        <p class="text-lg md:text-xl text-muted leading-relaxed mb-8">
+          結合<strong>商管數據分析</strong>、<strong>生成式 AI 多媒體應用</strong>與<strong>表演藝術跨領域背景</strong>，擅長從觀察需求出發，透過結構化工具解決問題並打造清晰具溫度的成果。
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#projects" class="px-6 py-3 rounded-xl bg-accent text-white text-sm font-semibold hover:bg-teal-800 transition-colors shadow-sm">
+            瀏覽精選專案
+          </a>
+          <a href="mailto:Zephyrchen516@gmail.com" class="px-6 py-3 rounded-xl bg-surface border border-slate-300 text-ink text-sm font-semibold hover:border-accent hover:text-accent transition-colors">
+            Zephyrchen516@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 關於我與學歷背景 -->
+    <section id="about" class="py-16 border-b border-slate-200/80">
+      <h2 class="text-2xl font-bold tracking-tight mb-8">關於我與學歷背景</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-surface p-7 rounded-2xl border border-slate-200/80 shadow-sm">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-accent mb-4">個人特質</h3>
+          <p class="text-muted leading-relaxed mb-4">
+            從小接受芭蕾與鋼琴訓練，高中就讀表演藝術科，培養出敏銳的觀察力、傾聽習慣與同理心。進入大學後跨領域投入經營管理與商業軟體應用，享受將繁雜資料整理成一目了然的圖表與實用方案。
+          </p>
+          <p class="text-muted leading-relaxed">
+            無論是團隊專案協作、顧客第一線服務，或自學 AI 影音與數據工具，都偏好務實迭代、把每個細節做到位。
+          </p>
+        </div>
+
+        <div class="bg-surface p-7 rounded-2xl border border-slate-200/80 shadow-sm space-y-6">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-accent">學歷背景</h3>
+
+          <div class="border-l-2 border-accent pl-4">
+            <div class="font-bold text-ink text-lg">亞洲大學</div>
+            <div class="text-sm font-medium text-ink/90">經營管理學系</div>
+            <div class="text-xs text-muted mt-1">學號：115031083</div>
+          </div>
+
+          <div class="border-l-2 border-slate-300 pl-4">
+            <div class="font-bold text-ink text-lg">新民高中</div>
+            <div class="text-sm font-medium text-ink/90">表演藝術科</div>
+            <div class="text-xs text-muted mt-1">跨領域美學、舞台表達與團隊協作基礎</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 工作經歷 -->
+    <section id="experience" class="py-16 border-b border-slate-200/80">
+      <h2 class="text-2xl font-bold tracking-tight mb-8">工作經歷</h2>
+      <div class="relative border-l-2 border-slate-200 ml-3 space-y-8">
+
+        <!-- herePoke 波奇這裏 -->
+        <div class="relative pl-8">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-accent ring-4 ring-canvas"></span>
+          <div class="bg-surface p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="text-lg font-bold text-ink">herePoke 波奇這裏 <span class="text-sm font-medium text-accent ml-1">兼職</span></h3>
+              <span class="text-sm font-medium text-muted bg-slate-100 px-3 py-1 rounded-full">2026/07 – 2026/09</span>
+            </div>
+            <ul class="list-disc list-inside text-sm text-muted space-y-1.5 mt-3">
+              <li>負責顧客點餐接待與收銀結帳作業，確保出餐流程順暢。</li>
+              <li>依客製化需求製作餐點，維持餐食品質與環境整潔。</li>
+              <li>即時協助處理客人問題與特殊需求，提供友善貼心的服務。</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 木門咖啡廳 -->
+        <div class="relative pl-8">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 ring-4 ring-canvas"></span>
+          <div class="bg-surface p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="text-lg font-bold text-ink">木門咖啡廳 <span class="text-sm font-medium text-muted ml-1">寒假工讀兩個月｜外場計時</span></h3>
+              <span class="text-sm font-medium text-muted bg-slate-100 px-3 py-1 rounded-full">2025/07 – 2025/08</span>
+            </div>
+            <ul class="list-disc list-inside text-sm text-muted space-y-1.5 mt-3">
+              <li>負責外場帶位、確認餐點內容與準確送餐。</li>
+              <li>執行結帳收銀作業並協助維持尖峰時段候位秩序。</li>
+              <li>主動觀察顧客需求，協助解決用餐過程中的各類問題。</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 核心技能 -->
+    <section id="skills" class="py-16 border-b border-slate-200/80">
+      <h2 class="text-2xl font-bold tracking-tight mb-8">核心技能</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-surface p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+          <h3 class="font-bold text-ink mb-3">商業軟體與數據分析</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 text-ink">Excel (XLOOKUP / 樞紐分析)</span>
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 text-ink">Power BI 儀表板</span>
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 text-ink">PowerPoint 簡報設計</span>
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 text-ink">資料清理與視覺化</span>
+          </div>
+        </div>
+
+        <div class="bg-surface p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+          <h3 class="font-bold text-ink mb-3">生成式 AI 與多媒體</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-accent-light/70 text-accent">HeyGen 虛擬人像</span>
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-accent-light/70 text-accent">Runway / Vidnoz</span>
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-accent-light/70 text-accent">Suno 配樂生成</span>
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-accent-light/70 text-accent">剪映影片剪輯</span>
+          </div>
+        </div>
+
+        <div class="bg-surface p-6 rounded-2xl border border-slate-200/80 shadow-sm">
+          <h3 class="font-bold text-ink mb-3">跨領域與軟實力</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 text-ink">團隊協作溝通</span>
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 text-ink">顧客服務應對</span>
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 text-ink">問題拆解與執行</span>
+            <span class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 text-ink">美學與敘事表達</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 精選專案 (2x2 網格) -->
+    <section id="projects" class="py-16 border-b border-slate-200/80">
+      <h2 class="text-2xl font-bold tracking-tight mb-8">精選專案</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+
+        <article class="bg-surface p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:border-accent/50 transition-colors">
+          <div class="text-xs font-semibold text-accent mb-2">商業軟體與智慧應用 • 數據競賽</div>
+          <h3 class="text-lg font-bold text-ink mb-2">台灣信用卡消費與人口結構分析</h3>
+          <p class="text-sm text-muted leading-relaxed mb-4">
+            整合政府開放資料平台之信用卡消費與歷年戶政人口數據，以 Excel 進行欄位清理與關聯對照，並運用 Power BI 建置互動式儀表板，分析六都與各產業消費趨勢。
+          </p>
+          <div class="text-xs text-muted font-medium">Excel • Power BI • 團隊四人協作</div>
+        </article>
+
+        <article class="bg-surface p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:border-accent/50 transition-colors">
+          <div class="text-xs font-semibold text-accent mb-2">人工智慧管理 • 期末影音專案</div>
+          <h3 class="text-lg font-bold text-ink mb-2">台南小吃與在地文化 AI 影片</h3>
+          <p class="text-sm text-muted leading-relaxed mb-4">
+            獨立負責影片製作，結合 HeyGen 虛擬主播、AI 生成圖像與影片素材、Suno 原創背景音樂及剪映後製剪輯，呈現神農街、國華街與花園夜市等台南在地飲食文化。
+          </p>
+          <div class="text-xs text-muted font-medium">HeyGen • Runway • Suno • 剪映</div>
+        </article>
+
+        <article class="bg-surface p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:border-accent/50 transition-colors">
+          <div class="text-xs font-semibold text-accent mb-2">永續發展與實踐 • 街頭宣導</div>
+          <h3 class="text-lg font-bold text-ink mb-2">SDG 12 責任消費與過度包裝倡議</h3>
+          <p class="text-sm text-muted leading-relaxed mb-4">
+            透過團隊街頭訪談與環保宣導推廣減塑理念，全程以平板展示海報與電子問卷取代紙本印刷，實踐永續倡議與個人行動的一致性。
+          </p>
+          <div class="text-xs text-muted font-medium">SDG 12 • 街頭訪談 • 無紙化宣導</div>
+        </article>
+
+        <article class="bg-surface p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:border-accent/50 transition-colors">
+          <div class="text-xs font-semibold text-accent mb-2">商業科技研究 • 個人報告</div>
+          <h3 class="text-lg font-bold text-ink mb-2">數位孿生（Digital Twin）應用研究報告</h3>
+          <p class="text-sm text-muted leading-relaxed mb-4">
+            探討數位孿生技術在商業與工業領域的實際應用，並以一級方程式賽車（Formula 1）為核心案例，分析即時數據模擬如何協助決策與效能優化。
+          </p>
+          <div class="text-xs text-muted font-medium">案例研究 • 產業趨勢分析</div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 專業證照 -->
+    <section id="certifications" class="py-16 border-b border-slate-200/80">
+      <h2 class="text-2xl font-bold tracking-tight mb-8">專業證照</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+
+        <div class="bg-surface p-6 rounded-2xl border border-slate-200/80 shadow-sm flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-accent-light/70 text-accent flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div>
+            <div class="text-xs font-semibold text-accent mb-1">CCEA 中華民國電腦教育發展協會</div>
+            <h3 class="font-bold text-ink">電腦應用專業能力：PowerPoint 2016 企業級</h3>
+          </div>
+        </div>
+
+        <div class="bg-surface p-6 rounded-2xl border border-slate-200/80 shadow-sm flex items-start gap-4">
+          <div class="w-12 h-12 rounded-xl bg-accent-light/70 text-accent flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div>
+            <div class="text-xs font-semibold text-accent mb-1">CCEA 中華民國電腦教育發展協會</div>
+            <h3 class="font-bold text-ink">電腦應用專業能力：電子商務 標準級 E-Commerce</h3>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 聯絡資訊 -->
+    <section id="contact" class="py-16">
+      <div class="bg-ink text-white p-8 md:p-12 rounded-3xl flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <h2 class="text-2xl font-bold mb-2">歡迎與我聯繫</h2>
+          <p class="text-slate-300 text-sm md:text-base">
+            如有專案交流、實習或合作機會，歡迎透過電子郵件聯絡。
+          </p>
+          <p class="text-slate-400 text-xs mt-3">
+            亞洲大學 經營管理學系｜學號：115031083
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="mailto:Zephyrchen516@gmail.com" class="px-6 py-3 rounded-xl bg-accent text-white text-sm font-semibold hover:bg-teal-600 transition-colors">
+            Zephyrchen516@gmail.com
+          </a>
+          <a href="https://github.com/Zephyr1655" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-xl bg-white/10 text-white text-sm font-semibold hover:bg-white/20 transition-colors">
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="py-8 text-center text-xs text-muted border-t border-slate-200/80">
+    © 2026 陳子喬 (Zephyr Chen). All rights reserved.
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  </script>
+</body>
+</html>
